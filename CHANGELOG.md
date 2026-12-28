@@ -1,5 +1,7 @@
 ### Unreleased
 
+### 3.2.0
+
 * Depend on the Rails component gems simple_calendar uses instead of all of `rails`. Apps that relied on simple_calendar to install Rails need to add `rails` to their own Gemfile.
 
 ### 3.1.3
