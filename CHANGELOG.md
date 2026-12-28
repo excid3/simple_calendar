@@ -1,5 +1,7 @@
 ### Unreleased
 
+* Depend on the Rails component gems simple_calendar uses instead of all of `rails`. Apps that relied on simple_calendar to install Rails need to add `rails` to their own Gemfile.
+
 ### 3.1.3
 
 * Pass request params to `url_for` under `params:` when building the Previous / Today / Next links, so no request param can be read as a URL option, including ones future Rails versions add. Query params that share a name with a URL option, like `user` or `port`, are carried over again instead of dropped. Routing params and params passed with the `params:` option still work as before. Custom calendars that override `url_for_*_view` can call `url_for_date(date)` to get the same protection.
